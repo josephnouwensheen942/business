@@ -1,21 +1,21 @@
 
 /* ===== Fill these in ===== */
 
-var OWNER_EMAIL = "your@email.com";
+var OWNER_EMAIL = "josephnouwensheen942@email.com";
 
 var LINKS = {
   exo: {
-    live: "",
-    github: ""
+    live: "https://josephnouwensheen942.github.io/exoplanetexplorer",
+    github: "https://github.com/josephnouwensheen942/exoplanetexplorer/"
   },
   yoga: {
-    live: ""
+    live: "https://josephnouwensheen942.github.io/Dr.Aannsmol/"
   }
 };
 
 var SOCIAL = [
-  // Example:
-  // {label:"Instagram", url:"https://instagram.com/you"}
+  {label:"Instagram", url:"https://instagram.com/jnouwen.sheen"},
+  {label:"GitHub", url:"https://github.com/josephnouwensheen942"}
 ];
 
 /* ========================= */
