@@ -26,7 +26,7 @@ nav.top a:hover{color:var(--ink)}
 @media(max-width:560px){nav.top ul{gap:14px;font-size:.78rem}}
 
 /* hero */
-.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden;border:0;padding:80px 0}
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden;border:0;padding:80px 0;background:linear-gradient(180deg,rgba(5,5,6,.55) 0%,rgba(5,5,6,.7) 65%,var(--bg) 100%),url("bgportfolio.png") center/cover no-repeat}
 .hero svg{position:absolute;right:-10%;top:0;width:90%;height:100%;opacity:.55;pointer-events:none}
 .hero .wrap{position:relative}
 h1{font-size:clamp(3rem,10vw,6.4rem);margin-bottom:28px;max-width:9ch}
@@ -97,7 +97,7 @@ textarea{min-height:130px;resize:vertical}
 /* contact */
 .contact{text-align:center}
 .contact .lead{margin:0 auto 40px}
-.avatar{width:84px;height:84px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;margin:0 auto 18px;font-weight:700;font-size:1.5rem;background:var(--panel)}
+.avatar{display:block;width:120px;height:120px;border-radius:50%;border:1px solid var(--line2);object-fit:cover;object-position:center top;margin:0 auto 20px;background:var(--panel)}
 .contact h3{font-size:1.3rem;margin-bottom:2px}
 .contact .sub{color:var(--muted);font-size:.9rem;margin:0 0 26px}
 .soc{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
