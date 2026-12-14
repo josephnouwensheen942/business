@@ -1,6 +1,6 @@
 /* ===== Fill these in ===== */
 
-var OWNER_EMAIL = "josephnouwensheen942@email.com";
+var OWNER_EMAIL = "josephnouwensheen942@gmail.com";
 
 /* Formspree endpoint (stores client enquiries) */
 var FORM_ENDPOINT = "https://formspree.io/f/xeakgbez";
