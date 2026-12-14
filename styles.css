@@ -26,9 +26,9 @@ nav.top a:hover{color:var(--ink)}
 @media(max-width:560px){nav.top ul{gap:14px;font-size:.78rem}}
 
 /* hero */
-.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden;border:0;padding:80px 0;background:linear-gradient(180deg,rgba(5,5,6,.55) 0%,rgba(5,5,6,.7) 65%,var(--bg) 100%),url("bgportfolio.png") center/cover no-repeat}
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden;border:0;padding:80px 0;background:linear-gradient(180deg,rgba(5,5,6,.4) 0%,rgba(5,5,6,.6) 65%,var(--bg) 100%),url("bgportfolio.png") center/cover no-repeat}
 .hero svg{position:absolute;right:-10%;top:0;width:90%;height:100%;opacity:.55;pointer-events:none}
-.hero .wrap{position:relative}
+.hero .wrap{position:relative;width:100%}
 h1{font-size:clamp(3rem,10vw,6.4rem);margin-bottom:28px;max-width:9ch}
 .role{font-size:1.15rem;margin:0 0 12px}
 .hero p.d{color:var(--muted);max-width:42ch;margin:0 0 36px}
